@@ -292,7 +292,6 @@
     (ok true)
   )
 )
-
 (define-public (cancel-payment (payment-id uint))
   (let
     (
