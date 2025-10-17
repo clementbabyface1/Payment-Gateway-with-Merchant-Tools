@@ -39,7 +39,6 @@
   { owner: principal }
   { merchant-id: uint }
 )
-
 ;; Payment Data
 (define-map payments
   { payment-id: uint }
