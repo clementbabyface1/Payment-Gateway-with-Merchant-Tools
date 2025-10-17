@@ -55,7 +55,6 @@
     expiry-tx: uint
   }
 )
-
 ;; Merchant Balances
 (define-map merchant-balances
   { merchant-id: uint }
