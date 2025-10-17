@@ -204,7 +204,6 @@
     (ok true)
   )
 )
-
 ;; Public functions - Payment Processing
 
 (define-public (create-payment 
