@@ -310,7 +310,6 @@
 )
 
 ;; Public functions - Settlement
-
 (define-public (withdraw-balance (merchant-id uint) (amount uint))
   (let
     (
